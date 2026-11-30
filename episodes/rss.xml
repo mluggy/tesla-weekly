@@ -10,7 +10,7 @@
       <link>{{SITE_URL}}</link>
     </image>
     <generator>coil — https://github.com/mluggy/coil</generator>
-    <lastBuildDate>Mon, 23 Nov 2026 20:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:34:17 GMT</lastBuildDate>
     <atom:link href="{{SITE_URL}}/rss.xml" rel="self" type="application/rss+xml" />
     <copyright>CC BY 4.0</copyright>
     <language>en</language>
@@ -482,6 +482,22 @@
       <itunes:image href="{{SITE_URL}}/s2026e28.jpg" />
       <itunes:season>2026</itunes:season>
       <itunes:episode>28</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <dc:creator>Michael Lugassy</dc:creator>
+    </item>
+    <item>
+      <title>SpaceX Merger Advance, EMAG Optimus Deal, Florida Cybercab Tease</title>
+      <description>Covers Tesla and SpaceX naming directors for merger talks, filing to acquire German machine maker EMAG for Optimus production, Cybercab sightings heading to Florida, and software updates including manual battery preconditioning and FSD features.</description>
+      <link>{{SITE_URL}}/29</link>
+      <guid isPermaLink="false">s2026e29</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="{{SITE_URL}}/s2026e29.mp3" length="14679795" type="audio/mpeg" />
+      <itunes:summary>Covers Tesla and SpaceX naming directors for merger talks, filing to acquire German machine maker EMAG for Optimus production, Cybercab sightings heading to Florida, and software updates including manual battery preconditioning and FSD features.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>10:10</itunes:duration>
+      <itunes:image href="{{SITE_URL}}/s2026e29.jpg" />
+      <itunes:season>2026</itunes:season>
+      <itunes:episode>29</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <dc:creator>Michael Lugassy</dc:creator>
     </item>
