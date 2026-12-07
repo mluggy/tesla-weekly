@@ -10,7 +10,7 @@
       <link>{{SITE_URL}}</link>
     </image>
     <generator>coil — https://github.com/mluggy/coil</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 21:34:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:03:30 GMT</lastBuildDate>
     <atom:link href="{{SITE_URL}}/rss.xml" rel="self" type="application/rss+xml" />
     <copyright>CC BY 4.0</copyright>
     <language>en</language>
@@ -498,6 +498,22 @@
       <itunes:image href="{{SITE_URL}}/s2026e29.jpg" />
       <itunes:season>2026</itunes:season>
       <itunes:episode>29</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <dc:creator>Michael Lugassy</dc:creator>
+    </item>
+    <item>
+      <title>Optimus Revenue Pivot, AI4.5 Scrapped, FSD China Launch</title>
+      <description>Covers Tesla&apos;s Dec. 3 shareholder meeting with Optimus 80% revenue forecast and FSD customer milestones, AI4.5 chip cancellation due to bandwidth issues, supervised FSD rollout in China, NHTSA recall petition denial, Robotaxi expansions to eight cities with next markets named, and service center shifts for Cybercab fleet operations.</description>
+      <link>{{SITE_URL}}/30</link>
+      <guid isPermaLink="false">s2026e30</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="{{SITE_URL}}/s2026e30.mp3" length="14748827" type="audio/mpeg" />
+      <itunes:summary>Covers Tesla&apos;s Dec. 3 shareholder meeting with Optimus 80% revenue forecast and FSD customer milestones, AI4.5 chip cancellation due to bandwidth issues, supervised FSD rollout in China, NHTSA recall petition denial, Robotaxi expansions to eight cities with next markets named, and service center shifts for Cybercab fleet operations.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:duration>10:13</itunes:duration>
+      <itunes:image href="{{SITE_URL}}/s2026e30.jpg" />
+      <itunes:season>2026</itunes:season>
+      <itunes:episode>30</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <dc:creator>Michael Lugassy</dc:creator>
     </item>
